@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SunMall - Potato Chips</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="bg-elements" aria-hidden="true">
+        <div class="bg-cir cir-1"></div>
+        <div class="bg-cir cir-2"></div>
+        <div class="bg-cir cir-3"></div>
+        <span class="float-dot dot-a"></span>
+        <span class="float-dot dot-b"></span>
+        <span class="float-dot dot-c"></span>
+        <span class="float-dot dot-d"></span>
+        <div class="zigzag-line zig-1"></div>
+        <div class="zigzag-line zig-2"></div>
+      </div>
+
+      <nav class="navbar">
+        <div class="logo">
+          <img src="./Images/Logo.png" alt="SunMall Logo" />
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle-input" />
+        <label
+          for="menu-toggle"
+          class="hamburger"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="nav-links">
+          <li><a href="#" class="active">HOME</a></li>
+          <li><a href="#">ABOUT</a></li>
+          <li><a href="#">CHIPS</a></li>
+          <li><a href="#">SERVICES</a></li>
+          <li><a href="#">CONTACT</a></li>
+        </ul>
+
+        <div class="nav-right">
+          <div class="search-cart-bar">
+            <div class="search">
+              <i class="fa-solid fa-search"></i>
+              <input type="text" placeholder="Search chips..." />
+            </div>
+            <div class="divider"></div>
+            <div class="cart-icon">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span class="badge">4</span>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="hero">
+        <div class="hero-left">
+          <div class="ingredients-badge anim-up anim-d1">
+            <i class="fa-solid fa-star"></i>
+            <span>100% REAL INGREDIENTS</span>
+          </div>
+
+          <h1 class="main-heading anim-up anim-d2">
+            EAT OUR <span class="text-green">GRILLED</span><br />
+            POTATO CHIPS
+            <div class="squiggle">
+              <svg
+                width="220"
+                height="22"
+                viewBox="0 0 220 22"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  class="squiggle-path"
+                  d="M2 16C22 4 38 16 55 16C72 16 88 4 105 16C122 28 138 4 155 16C172 28 192 4 215 16"
+                  stroke="#FFB300"
+                  stroke-width="3.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+          </h1>
+
+          <p class="subtext anim-up anim-d3">
+            Satisfying savory Chinese meat sauce chips<br />
+            crafted with 100% real, wholesome ingredients.
+          </p>
+
+          <div class="action-row anim-up anim-d4">
+            <button class="add-to-cart-btn">
+              <div class="cart-icon-bg">
+                <i class="fa-solid fa-basket-shopping"></i>
+              </div>
+              <span>ADD TO CART</span>
+            </button>
+            <div class="quantity-selector">
+              <span class="qty-label">QTY</span>
+              <span class="qty">02</span>
+            </div>
+          </div>
+
+          <div class="features-row anim-up anim-d5">
+            <div class="feature-item">
+              <div class="feature-icon icon-green">
+                <i class="fa-solid fa-leaf"></i>
+              </div>
+              <div class="feature-text">
+                <strong>100% NATURAL</strong>
+                <span>No artificial flavors</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon icon-orange">
+                <i class="fa-solid fa-fire-burner"></i>
+              </div>
+              <div class="feature-text">
+                <strong>OVEN GRILLED</strong>
+                <span>Not fried</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon icon-red">
+                <i class="fa-solid fa-heart"></i>
+              </div>
+              <div class="feature-text">
+                <strong>TASTY & CRUNCHY</strong>
+                <span>Irresistible bite</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENTER -->
+        <div class="hero-center">
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="main-circle"></div>
+          <img
+            src="./Images/main-chips.png"
+            alt="Main Chips Packet"
+            class="main-chip-image"
+          />
+          <div class="price-tag">
+            <span class="price-label">FROM</span>
+            <span class="price-val">$11<sup>.50</sup></span>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="flavor-timeline">
+            <div class="timeline-line"></div>
+
+            <div class="flavor-item anim-right anim-d1">
+              <div class="flavor-icon icon-bg-green">
+                <i class="fa-solid fa-pepper-hot"></i>
+              </div>
+              <div class="flavor-text">
+                <strong>EXTRA CHILI</strong>
+                <p>
+                  Zha jiang mian is crazy hot<br />even when it's simplified.
+                </p>
+              </div>
+            </div>
+
+            <div class="flavor-item anim-right anim-d2">
+              <div class="flavor-icon icon-bg-red">
+                <i class="fa-solid fa-drumstick-bite"></i>
+              </div>
+              <div class="flavor-text">
+                <strong>BEEF FLAVOUR</strong>
+                <p>Comes with extra energy,<br />calories and protein.</p>
+              </div>
+            </div>
+
+            <div class="flavor-item anim-right anim-d3">
+              <div class="flavor-icon icon-bg-orange">
+                <i class="fa-solid fa-fire"></i>
+              </div>
+              <div class="flavor-text">
+                <strong>SMOKEY SAUCE</strong>
+                <p>
+                  The meat sauce is kind of<br />reminiscent of a classic BBQ.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <section class="top-flavours-section">
+        <div class="section-left">
+          <span class="section-tag">BESTSELLERS</span>
+          <h2>OUR TOP<br />FLAVOURS</h2>
+          <svg
+            class="squiggle-small"
+            width="60"
+            height="8"
+            viewBox="0 0 60 8"
+            fill="none"
+          >
+            <path
+              d="M2 4C12 0 18 8 30 4C42 0 48 8 58 4"
+              stroke="#FFB300"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            />
+          </svg>
+          <p class="section-sub">
+            Handpicked crowd favourites — each one a flavour adventure.
+          </p>
+          <div class="carousel-arrows">
+            <a href="#card-1" class="arrow arr-prev" aria-label="Previous">
+              <i class="fa-solid fa-arrow-left"></i>
+            </a>
+            <a href="#card-2" class="arrow arr-next" aria-label="Next">
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="product-cards">
+          <div class="card" id="card-1">
+            <div class="card-badge">HOT</div>
+            <div class="card-image-wrap">
+              <img src="./Images/chips1.png" alt="Black Barbecue" />
+            </div>
+            <div class="card-details">
+              <h3>BLACK BARBECUE</h3>
+              <div class="rating">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <span class="rating-num">(4.8)</span>
+              </div>
+              <p class="card-desc">
+                Bold smoky BBQ with a charcoal-kissed finish.
+              </p>
+              <div class="price-action">
+                <div>
+                  <span class="price-old">$14.00</span>
+                  <span class="price">$12.30</span>
+                </div>
+                <button class="order-btn">
+                  ORDER <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card card-featured" id="card-2">
+            <div class="card-badge badge-gold">TOP</div>
+            <div class="card-image-wrap">
+              <img src="./Images/chips2.png" alt="Mr. Potato" />
+            </div>
+            <div class="card-details">
+              <h3>MR. POTATO</h3>
+              <div class="rating">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <span class="rating-num">(5.0)</span>
+              </div>
+              <p class="card-desc">
+                Classic golden crisp — the crowd's all-time favourite.
+              </p>
+              <div class="price-action">
+                <div>
+                  <span class="price-old">$18.00</span>
+                  <span class="price">$15.89</span>
+                </div>
+                <button class="order-btn">
+                  ORDER <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" id="card-3">
+            <div class="card-badge badge-blue">NEW</div>
+            <div class="card-image-wrap">
+              <img src="./Images/chips3.png" alt="Tom Yomm" />
+            </div>
+            <div class="card-details">
+              <h3>TOM YOMM</h3>
+              <div class="rating">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <span class="rating-num">(4.7)</span>
+              </div>
+              <p class="card-desc">
+                Thai-inspired spicy prawn soup — tangy & addictive.
+              </p>
+              <div class="price-action">
+                <div>
+                  <span class="price-old">$13.00</span>
+                  <span class="price">$11.50</span>
+                </div>
+                <button class="order-btn">
+                  ORDER <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
